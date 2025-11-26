@@ -1,0 +1,16 @@
+{
+  "name": "test-database",
+  "version": "0.0.1",
+  "main": "Database.js",
+  "scripts": {
+    "test": "node test/index.js"
+  },
+  "keywords": [
+    "database",
+    "json",
+    "node"
+  ],
+  "author": "furyafes",
+  "license": "MIT",
+  "description": "An easy-to-read, test-built JSON database"
+}
